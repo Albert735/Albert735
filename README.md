@@ -10,13 +10,13 @@ I mainly work with **React, Next.js, React Native, and Tailwind CSS**, and I'm c
 
 ---
 
-## 🚀 What I'm Working On
+##  What I'm Working On
 
-### 🐟 AquaNet
+###  AquaNet
 
 A fish farming management platform focused on making aquaculture operations easier to monitor and manage through a modern digital experience.
 
-### 🗺️ Raute
+###  Raute
 
 A university campus navigation app designed to help students **find buildings, search locations, get walking directions, manage their timetable, and navigate to classes**.
 
@@ -66,18 +66,18 @@ Built with React Native, Expo, Mapbox, and a strong focus on polished mobile UI.
 
 ---
 
-## 🎯 Currently Learning
+##  Currently Learning
 
-* ⚡ Next.js & modern full-stack development
-* 🔧 Backend development & API design
-* 🗄️ Databases and data modeling
-* 🧠 Better software architecture
-* 📱 Advanced React Native development
-* 🎨 Product design & UI/UX
+*  Next.js & modern full-stack development
+*  Backend development & API design
+*  Databases and data modeling
+*  Better software architecture
+*  Advanced React Native development
+*  Product design & UI/UX
 
 ---
 
-## 💡 What I Enjoy
+##  What I Enjoy
 
 * Building beautiful interfaces
 * Turning designs into functional products
@@ -89,7 +89,7 @@ Built with React Native, Expo, Mapbox, and a strong focus on polished mobile UI.
 
 ---
 
-## 🤝 Let's Collaborate
+##  Let's Collaborate
 
 I'm always interested in working on projects with **strong ideas and great UI**.
 
@@ -100,7 +100,7 @@ If you're building something interesting — especially a web app, mobile app, o
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -120,7 +120,7 @@ If you're building something interesting — especially a web app, mobile app, o
 
 ---
 
-## 🐍 Contribution Graph
+##  Contribution Graph
 
 <div align="center">
 
@@ -130,7 +130,7 @@ If you're building something interesting — especially a web app, mobile app, o
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 <div align="center">
 
