@@ -12,12 +12,12 @@ I design and build web and mobile products with React, Next.js and React Native,
   <img src="./tailwindcss.svg" height="20" alt="Tailwind CSS" title="Tailwind CSS">
   <img src="./expo.svg" height="20" alt="Expo" title="Expo">
   <img src="./mapbox.svg" height="20" alt="Mapbox" title="Mapbox">
-  <img src="./assets/nodedotjs.svg" height="20" alt="Node.js" title="Node.js">
-  <img src="./assets/express.svg" height="20" alt="Express" title="Express">
-  <img src="./assets/mongodb.svg" height="20" alt="MongoDB" title="MongoDB">
-  <img src="./assets/firebase.svg" height="20" alt="Firebase" title="Firebase">
-  <img src="./assets/figma.svg" height="20" alt="Figma" title="Figma">
-  <img src="./assets/framer.svg" height="20" alt="Framer" title="Framer">
+  <img src="./nodedotjs.svg" height="20" alt="Node.js" title="Node.js">
+  <img src="./express.svg" height="20" alt="Express" title="Express">
+  <img src="./mongodb.svg" height="20" alt="MongoDB" title="MongoDB">
+  <img src="./firebase.svg" height="20" alt="Firebase" title="Firebase">
+  <img src="./figma.svg" height="20" alt="Figma" title="Figma">
+  <img src="./framer.svg" height="20" alt="Framer" title="Framer">
 </p>
 
 [Portfolio](https://albert-folio-v1.vercel.app) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/albert-quaye-3a39682b0/) &nbsp;&nbsp; [X](https://x.com/_Jaytee03) &nbsp;&nbsp; [Email](mailto:03jayteee@gmail.com)
